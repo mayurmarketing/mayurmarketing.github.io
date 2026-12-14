@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mayur Patil — Performance &amp; Growth Marketer</title>
+  <meta
+    name="description"
+    content="Mayur Patil — Performance Marketer at Graphy | Meta & Google Ads | SaaS, EdTech & Coaching. Based in Bengaluru, India."
+  />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --text-subtle: #64748b;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --accent-soft: rgba(37, 99, 235, 0.08);
+      --accent-border: rgba(37, 99, 235, 0.22);
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --max-width: 960px;
+      --header-height: 68px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--header-height) + 24px);
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+      background: none;
+      border: 0;
+      cursor: pointer;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin-inline: auto;
+      padding-inline: 24px;
+    }
+
+    /* Header / Navigation */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background-color: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: var(--header-height);
+      gap: 24px;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      white-space: nowrap;
+    }
+
+    .brand-dot {
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .nav-links a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      transition: color 0.15s ease;
+      position: relative;
+      padding-block: 4px;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--accent);
+    }
+
+    .menu-toggle {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    .mobile-nav {
+      display: none;
+      border-top: 1px solid var(--border);
+      background-color: var(--bg);
+      padding: 12px 24px 20px;
+    }
+
+    .mobile-nav.open {
+      display: block;
+    }
+
+    .mobile-nav a {
+      display: block;
+      padding: 10px 0;
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .mobile-nav a:last-child {
+      border-bottom: 0;
+    }
+
+    .mobile-nav a:hover,
+    .mobile-nav a.active {
+      color: var(--accent);
+    }
+
+    /* Sections */
+    .section {
+      padding-block: 72px;
+      border-top: 1px solid var(--border);
+    }
+
+    .section-label {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      margin: 0 0 32px;
+      font-size: clamp(1.5rem, 2.5vw, 1.875rem);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.25;
+      color: var(--text);
+    }
+
+    /* Hero */
+    .hero {
+      padding-block: 88px 72px;
+    }
+
+    .hero-location {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 24px;
+    }
+
+    .hero-location svg {
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .hero-name {
+      margin: 0 0 16px;
+      font-size: clamp(2.35rem, 5vw, 3.5rem);
+      font-weight: 800;
+      letter-spacing: -0.035em;
+      line-height: 1.1;
+      color: var(--text);
+    }
+
+    .hero-tagline {
+      margin: 0 0 32px;
+      max-width: 660px;
+      font-size: clamp(1.1rem, 2vw, 1.325rem);
+      font-weight: 400;
+      line-height: 1.5;
+      color: var(--text-muted);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: var(--radius-sm);
+      font-size: 0.9375rem;
+      font-weight: 600;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #ffffff;
+      border: 1px solid var(--accent);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+
+    .btn-secondary {
+      background-color: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent-border);
+      background-color: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    /* Impact Numbers */
+    .impact-section {
+      padding-block: 64px;
+    }
+
+    .impact-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .impact-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      transition: border-color 0.2s ease;
+    }
+
+    .impact-card:hover {
+      border-color: var(--accent-border);
+    }
+
+    .impact-value {
+      font-size: clamp(1.35rem, 2.1vw, 1.65rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.2;
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .impact-desc {
+      margin: 0;
+      font-size: 0.9rem;
+      line-height: 1.45;
+      color: var(--text-muted);
+    }
+
+    /* About */
+    .about-text {
+      margin: 0;
+      max-width: 68ch;
+      font-size: 1.125rem;
+      line-height: 1.75;
+      color: var(--text-muted);
+    }
+
+    /* Experience Timeline */
+    .timeline {
+      position: relative;
+      padding-left: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 36px;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 6px;
+      top: 8px;
+      bottom: 8px;
+      width: 1px;
+      background-color: var(--border);
+    }
+
+    .timeline-item {
+      position: relative;
+    }
+
+    .timeline-dot {
+      position: absolute;
+      left: -28px;
+      top: 7px;
+      width: 13px;
+      height: 13px;
+      border-radius: 999px;
+      background-color: var(--bg);
+      border: 2px solid var(--text-subtle);
+    }
+
+    .timeline-item.current .timeline-dot {
+      border-color: var(--accent);
+      background-color: var(--accent);
+      box-shadow: 0 0 0 4px var(--accent-soft);
+    }
+
+    .timeline-card {
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      transition: border-color 0.2s ease;
+    }
+
+    .timeline-card:hover {
+      border-color: var(--accent-border);
+    }
+
+    .timeline-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px 16px;
+      margin-bottom: 14px;
+    }
+
+    .timeline-role {
+      margin: 0;
+      font-size: 1.125rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--text);
+    }
+
+    .timeline-company {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .timeline-date {
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--text-subtle);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .timeline-item.current .timeline-date {
+      color: var(--accent);
+      background-color: var(--accent-soft);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .timeline-bullets {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .timeline-bullets li {
+      position: relative;
+      padding-left: 16px;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    .timeline-bullets li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.62em;
+      width: 5px;
+      height: 5px;
+      border-radius: 999px;
+      background-color: var(--accent);
+      opacity: 0.7;
+    }
+
+    /* Skills */
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skill-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 10px 18px;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-size: 0.9375rem;
+      font-weight: 500;
+      color: var(--text);
+      transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .skill-pill:hover {
+      border-color: var(--accent-border);
+      background-color: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    /* Certifications */
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .cert-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 18px 20px;
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      transition: border-color 0.2s ease;
+    }
+
+    .cert-card:hover {
+      border-color: var(--accent-border);
+    }
+
+    .cert-icon {
+      color: var(--accent);
+      margin-top: 2px;
+      flex-shrink: 0;
+    }
+
+    .cert-title {
+      margin: 0;
+      font-size: 0.9625rem;
+      font-weight: 600;
+      color: var(--text);
+      line-height: 1.4;
+    }
+
+    /* Education */
+    .edu-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .edu-card {
+      padding: 22px 20px;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .edu-year {
+      font-size: 0.825rem;
+      font-weight: 600;
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .edu-degree {
+      margin: 0;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.35;
+    }
+
+    .edu-school {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    /* Contact */
+    .contact-box {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 36px 32px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .contact-copy h2 {
+      margin: 0 0 8px;
+      font-size: clamp(1.375rem, 2.5vw, 1.65rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+
+    .contact-copy p {
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 0.975rem;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding-block: 28px;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.875rem;
+      color: var(--text-subtle);
+    }
+
+    .back-to-top {
+      color: var(--text-muted);
+      font-weight: 500;
+      transition: color 0.15s ease;
+    }
+
+    .back-to-top:hover {
+      color: var(--accent);
+    }
+
+    /* Subtle reveal animation */
+    .reveal {
+      opacity: 1;
+      transform: none;
+      transition: opacity 0.45s ease, transform 0.45s ease;
+    }
+
+    .js-enabled .reveal:not(.is-visible) {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+
+    .js-enabled .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .js-enabled .reveal:not(.is-visible) {
+        opacity: 1;
+        transform: none;
+      }
+
+      .reveal {
+        transition: none;
+      }
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 860px) {
+      .impact-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .edu-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 720px) {
+      .nav-links {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .hero {
+        padding-block: 60px 52px;
+      }
+
+      .section {
+        padding-block: 52px;
+      }
+
+      .impact-section {
+        padding-block: 48px;
+      }
+
+      .cert-grid,
+      .edu-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-box {
+        padding: 28px 22px;
+      }
+    }
+
+    @media (max-width: 500px) {
+      .container {
+        padding-inline: 18px;
+      }
+
+      .impact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .timeline {
+        padding-left: 22px;
+      }
+
+      .timeline-dot {
+        left: -22px;
+      }
+
+      .timeline-card {
+        padding: 18px;
+      }
+
+      .hero-actions,
+      .contact-links {
+        width: 100%;
+      }
+
+      .hero-actions .btn,
+      .contact-links .btn {
+        flex: 1 1 auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">Mayur Patil<span class="brand-dot">.</span></a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#impact">Impact</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menuToggle"
+        aria-expanded="false"
+        aria-controls="mobileNav"
+        aria-label="Toggle navigation menu"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="17" x2="20" y2="17"></line>
+        </svg>
+      </button>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+      <a href="#impact">Impact</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-location">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <span>Bengaluru, India</span>
+        </div>
+
+        <h1 class="hero-name">Mayur Patil</h1>
+        <p class="hero-tagline">
+          Performance Marketer at Graphy | Meta &amp; Google Ads | SaaS, EdTech &amp; Coaching
+        </p>
+
+        <div class="hero-actions">
+          <a href="#experience" class="btn btn-primary">View Experience</a>
+          <a
+            href="https://www.linkedin.com/in/mayur-patil24/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-secondary"
+          >
+            LinkedIn
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17L17 7"></path>
+              <path d="M7 7h10v10"></path>
+            </svg>
+          </a>
+          <a
+            href="https://github.com/mayurmarketing"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-secondary"
+          >
+            GitHub
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17L17 7"></path>
+              <path d="M7 7h10v10"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Impact Numbers -->
+    <section id="impact" class="section impact-section">
+      <div class="container">
+        <span class="section-label">Impact</span>
+        <h2 class="section-title">Selected Outcomes</h2>
+
+        <div class="impact-grid">
+          <article class="impact-card reveal">
+            <div class="impact-value">&#8377;5 Cr+</div>
+            <p class="impact-desc">Ad spend experience</p>
+          </article>
+
+          <article class="impact-card reveal">
+            <div class="impact-value">2x</div>
+            <p class="impact-desc">Organic revenue in 6 months (Playto Labs, SEO)</p>
+          </article>
+
+          <article class="impact-card reveal">
+            <div class="impact-value">0 to 1.5M</div>
+            <p class="impact-desc">Pageviews in 12 months (own Marathi blog)</p>
+          </article>
+
+          <article class="impact-card reveal">
+            <div class="impact-value">$0 to $1,200/month</div>
+            <p class="impact-desc">Revenue (own blog)</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container">
+        <span class="section-label">About</span>
+        <h2 class="section-title">Approach &amp; Focus</h2>
+        <p class="about-text reveal">
+          Performance and growth marketer with 3+ years of scaling lead and sales campaigns for EdTech, SaaS and coaching businesses. I think from first principles and blend creativity with data to turn marketing budgets into pipeline and revenue.
+        </p>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section">
+      <div class="container">
+        <span class="section-label">Experience</span>
+        <h2 class="section-title">Career Timeline</h2>
+
+        <div class="timeline">
+          <article class="timeline-item current reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <h3 class="timeline-role">
+                  Performance Marketing <span class="timeline-company">@ Graphy Inc.</span>
+                </h3>
+                <span class="timeline-date">Feb 2026 to present</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Manage Meta Ads and Google Ads strategy and execution</li>
+                <li>Building a deep understanding of the creator economy</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <h3 class="timeline-role">
+                  Marketing Executive <span class="timeline-company">@ Playto Labs</span>
+                </h3>
+                <span class="timeline-date">Dec 2024 to Feb 2026</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Worked in the Founder's Office on marketing and pre-sales priorities</li>
+                <li>Managed performance marketing and organic search</li>
+                <li>Led the pre-sales team for 6 months</li>
+                <li>Improved lead-to-MQL/SQL conversion across marketing and pre-sales</li>
+                <li>Ran experiments for kids' EdTech funnels in the US, Canada, UK, Australia and Middle East</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <h3 class="timeline-role">
+                  SEO Executive <span class="timeline-company">@ Playto Labs</span>
+                </h3>
+                <span class="timeline-date">Oct 2023 to Nov 2024</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Grew organic revenue 2x within 6 months</li>
+                <li>Owned SEO strategy and execution, including on-page SEO and backlinks</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <h3 class="timeline-role">
+                  Founder <span class="timeline-company">(Stealth)</span>
+                </h3>
+                <span class="timeline-date">Dec 2020 to Sep 2023</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Built a Marathi blog on WordPress from 0 to 1.5M pageviews in 12 months while in college</li>
+                <li>Earned up to $1,200/month from AdSense and paid collaborations</li>
+                <li>Built and sold multiple niche websites</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="container">
+        <span class="section-label">Skills</span>
+        <h2 class="section-title">Core Capabilities</h2>
+
+        <ul class="skills-grid reveal">
+          <li class="skill-pill">Meta Ads</li>
+          <li class="skill-pill">Google Ads</li>
+          <li class="skill-pill">Performance Marketing</li>
+          <li class="skill-pill">Growth Marketing</li>
+          <li class="skill-pill">SEO</li>
+          <li class="skill-pill">Omni-Channel Marketing</li>
+          <li class="skill-pill">Creator Economy</li>
+          <li class="skill-pill">WebEngage</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <span class="section-label">Certifications</span>
+        <h2 class="section-title">Credentials</h2>
+
+        <div class="cert-grid">
+          <div class="cert-card reveal">
+            <svg class="cert-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <p class="cert-title">Growth Hacking with Digital Marketing</p>
+          </div>
+
+          <div class="cert-card reveal">
+            <svg class="cert-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <p class="cert-title">MoEngage Growth Marketer Expert</p>
+          </div>
+
+          <div class="cert-card reveal">
+            <svg class="cert-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <p class="cert-title">Claude 101</p>
+          </div>
+
+          <div class="cert-card reveal">
+            <svg class="cert-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <p class="cert-title">Campaign Management on WebEngage</p>
+          </div>
+
+          <div class="cert-card reveal">
+            <svg class="cert-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <p class="cert-title">RISE: Mastery in Retention</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section">
+      <div class="container">
+        <span class="section-label">Education</span>
+        <h2 class="section-title">Academic &amp; Marketing Programs</h2>
+
+        <div class="edu-grid">
+          <article class="edu-card reveal">
+            <span class="edu-year">2021 to 2023</span>
+            <h3 class="edu-degree">M.Tech in Computer Science</h3>
+            <p class="edu-school">North Maharashtra University</p>
+          </article>
+
+          <article class="edu-card reveal">
+            <span class="edu-year">2026</span>
+            <h3 class="edu-degree">Marketing</h3>
+            <p class="edu-school">Reforge</p>
+          </article>
+
+          <article class="edu-card reveal">
+            <span class="edu-year">2026</span>
+            <h3 class="edu-degree">Marketing</h3>
+            <p class="edu-school">CXL</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <span class="section-label">Contact</span>
+        <div class="contact-box reveal">
+          <div class="contact-copy">
+            <h2>Connect Online</h2>
+            <p>Find my work and professional profile on LinkedIn and GitHub.</p>
+          </div>
+
+          <div class="contact-links">
+            <a
+              href="https://www.linkedin.com/in/mayur-patil24/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+              LinkedIn
+            </a>
+
+            <a
+              href="https://github.com/mayurmarketing"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+              </svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Mayur Patil — Bengaluru, India</span>
+      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      document.documentElement.classList.add("js-enabled");
+
+      var menuToggle = document.getElementById("menuToggle");
+      var mobileNav = document.getElementById("mobileNav");
+      var mobileLinks = mobileNav ? mobileNav.querySelectorAll("a") : [];
+
+      if (menuToggle && mobileNav) {
+        menuToggle.addEventListener("click", function () {
+          var isOpen = mobileNav.classList.toggle("open");
+          menuToggle.setAttribute("aria-expanded", String(isOpen));
+        });
+
+        mobileLinks.forEach(function (link) {
+          link.addEventListener("click", function () {
+            mobileNav.classList.remove("open");
+            menuToggle.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+
+      // Highlight active navigation link based on visible section
+      var sections = document.querySelectorAll("main section[id]");
+      var navLinks = document.querySelectorAll(".nav-links a, .mobile-nav a");
+
+      if ("IntersectionObserver" in window && sections.length) {
+        var sectionObserver = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (!entry.isIntersecting) return;
+              var id = entry.target.getAttribute("id");
+              navLinks.forEach(function (link) {
+                var matches = link.getAttribute("href") === "#" + id;
+                link.classList.toggle("active", matches);
+              });
+            });
+          },
+          { rootMargin: "-35% 0px -55% 0px", threshold: 0 }
+        );
+
+        sections.forEach(function (section) {
+          sectionObserver.observe(section);
+        });
+      }
+
+      // Subtle scroll reveal for cards and timeline items
+      var reveals = document.querySelectorAll(".reveal");
+      if ("IntersectionObserver" in window && reveals.length) {
+        var revealObserver = new IntersectionObserver(
+          function (entries, observer) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { rootMargin: "0px 0px -40px 0px", threshold: 0.08 }
+        );
+
+        reveals.forEach(function (el) {
+          revealObserver.observe(el);
+        });
+      } else {
+        reveals.forEach(function (el) {
+          el.classList.add("is-visible");
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
